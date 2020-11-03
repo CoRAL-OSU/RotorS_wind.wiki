@@ -5,6 +5,7 @@ The multi-rotor pose (position and orientation) and wind velocity is recorded as
 **Wind Plugin Macro**
 
 Here is an example of the extended plugin macro to be edited from mav_with_wind_gust.gazebo to define numerous necessary user-defined variables:
+
  <xacro:wind_plugin_macro
     namespace="${namespace}"
     xyz_offset="0 0 0"
