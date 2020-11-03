@@ -2,7 +2,7 @@ The simulator is capable of loading time varying wind. Please look [here](https:
 
 The multi-rotor pose (position and orientation) and wind velocity is recorded as rosbag, to convert rosbag to csv, please go to this [Utility Repo](https://github.com/a-tab-a/Utilities-NRI.git).
 
-**Wind Plugin Macro**
+Wind Plugin Macro
 
 Here is an example of the extended plugin macro to be edited from mav_with_wind_gust.gazebo to define numerous necessary user-defined variables:
 
